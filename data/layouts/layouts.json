@@ -4392,6 +4392,18 @@
       "secondary_tileset": "gTileset_PalletTown",
       "border_filepath": "data/layouts/Island1/border.bin",
       "blockdata_filepath": "data/layouts/Island1/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHED",
+      "name": "Shed_Layout",
+      "width": 7,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SafariZoneBuilding",
+      "border_filepath": "data/layouts/Shed/border.bin",
+      "blockdata_filepath": "data/layouts/Shed/map.bin"
     }
   ]
 }

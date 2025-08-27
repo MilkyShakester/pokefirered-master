@@ -22,6 +22,14 @@
       "elevation": 3,
       "dest_map": "MAP_PALLET_TOWN_PLAYERS_HOUSE_1F",
       "dest_warp_id": "2"
+    },
+    {
+      "warp_id": "WARP_ID_PALLET_TEST",
+      "x": 10,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_ISLAND1",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],

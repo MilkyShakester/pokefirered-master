@@ -4,6 +4,7 @@
     "gMapGroup_Dungeons",
     "gMapGroup_SpecialArea",
     "gMapGroup_TownsAndRoutes",
+    "gMapGroup_IndoorIsland",
     "gMapGroup_IndoorPallet",
     "gMapGroup_IndoorViridian",
     "gMapGroup_IndoorPewter",
@@ -239,6 +240,7 @@
     "NavelRock_Harbor"
   ],
   "gMapGroup_TownsAndRoutes": [
+    "Island1",
     "PalletTown",
     "ViridianCity",
     "PewterCity",
@@ -304,8 +306,10 @@
     "SevenIsland_TrainerTower",
     "SevenIsland_SevaultCanyon_Entrance",
     "SevenIsland_SevaultCanyon",
-    "SevenIsland_TanobyRuins",
-    "Island1"
+    "SevenIsland_TanobyRuins"
+  ],
+  "gMapGroup_IndoorIsland": [
+    "Shed"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",

@@ -1363,3 +1363,6 @@ Text_TestMsg::
 
 	.include "data/maps/Island1/scripts.inc"
 	.include "data/maps/Island1/text.inc"
+
+	.include "data/maps/Shed/scripts.inc"
+	.include "data/maps/Shed/text.inc"
